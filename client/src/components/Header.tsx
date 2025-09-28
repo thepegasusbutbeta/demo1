@@ -20,9 +20,17 @@ export default function Header() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <h1 className="text-2xl font-bold text-primary" data-testid="text-logo">
-              Anaya Group
-            </h1>
+            <div className="flex items-center space-x-3">
+              {/* Logo Image - you can add your logo file here */}
+              <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center">
+                {/* Uncomment and update the line below when you add your logo file */}
+                {/* <img src="/path/to/your/logo.png" alt="Anaya Group Logo" className="w-8 h-8 object-contain" /> */}
+                <span className="text-primary font-bold text-lg">A</span>
+              </div>
+              <h1 className="text-2xl font-bold text-primary" data-testid="text-logo">
+                Anaya Group
+              </h1>
+            </div>
           </div>
 
           {/* Desktop Navigation */}

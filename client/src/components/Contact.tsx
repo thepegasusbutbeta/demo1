@@ -56,7 +56,7 @@ export default function Contact() {
     {
       icon: Phone,
       title: 'Phone',
-      content: '(555) 123-4567',
+      content: '+91 79899 14699',
       description: 'Mon-Fri 9AM-6PM'
     },
     {
@@ -68,8 +68,8 @@ export default function Contact() {
     {
       icon: MapPin,
       title: 'Office',
-      content: '123 Real Estate Blvd, Suite 100',
-      description: 'Los Angeles, CA 90210'
+      content: 'Moinabad - Pargi Road',
+      description: ''
     },
     {
       icon: Clock,
@@ -231,7 +231,7 @@ export default function Contact() {
                           type="tel"
                           value={formData.phone}
                           onChange={(e) => handleInputChange('phone', e.target.value)}
-                          placeholder="(555) 123-4567"
+                          placeholder="+91 79899 14699"
                           data-testid="input-phone"
                         />
                       </div>

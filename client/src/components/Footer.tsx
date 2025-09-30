@@ -59,7 +59,7 @@ export default function Footer() {
               <div className="space-y-2">
                 <div className="flex items-center text-sm">
                   <Phone className="h-4 w-4 mr-2" />
-                  <span data-testid="text-footer-phone">(555) 123-4567</span>
+                  <span data-testid="text-footer-phone">+91 79899 14699</span>
                 </div>
                 <div className="flex items-center text-sm">
                   <Mail className="h-4 w-4 mr-2" />
@@ -68,8 +68,7 @@ export default function Footer() {
                 <div className="flex items-start text-sm">
                   <MapPin className="h-4 w-4 mr-2 mt-0.5" />
                   <span data-testid="text-footer-address">
-                    123 Real Estate Blvd, Suite 100<br />
-                    Los Angeles, CA 90210
+                    Moinabad - Pargi Road
                   </span>
                 </div>
               </div>

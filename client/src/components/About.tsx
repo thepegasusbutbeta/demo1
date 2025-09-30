@@ -119,37 +119,6 @@ export default function About() {
             </Card>
           </div>
         </div>
-
-        {/* Team Section Preview */}
-        <div className="mt-16 text-center">
-          <h3 className="text-2xl font-bold text-foreground mb-4" data-testid="text-team-title">
-            Meet Our Expert Team
-          </h3>
-          <p className="text-muted-foreground mb-8 max-w-2xl mx-auto" data-testid="text-team-description">
-            Our experienced professionals are dedicated to providing you with exceptional service 
-            and expertise in every real estate transaction.
-          </p>
-          
-          {/* Team Preview Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
-            {/* todo: remove mock functionality */}
-            {['Sarah Johnson', 'Michael Chen', 'Emily Rodriguez'].map((name, index) => (
-              <Card key={index} className="hover-elevate transition-all duration-300">
-                <CardContent className="p-6 text-center">
-                  <div className="w-16 h-16 bg-primary/10 rounded-full mx-auto mb-4 flex items-center justify-center">
-                    <Users className="h-8 w-8 text-primary" />
-                  </div>
-                  <h4 className="font-semibold text-foreground mb-2" data-testid={`text-team-member-${index}-name`}>
-                    {name}
-                  </h4>
-                  <p className="text-sm text-muted-foreground" data-testid={`text-team-member-${index}-role`}>
-                    {index === 0 ? 'Senior Real Estate Agent' : index === 1 ? 'Property Investment Specialist' : 'Luxury Home Consultant'}
-                  </p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   );

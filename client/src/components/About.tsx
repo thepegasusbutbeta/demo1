@@ -44,7 +44,7 @@ export default function About() {
                 Your Trusted Real Estate Partner Since 2008
               </h2>
               <p className="text-lg text-muted-foreground mb-6" data-testid="text-about-description">
-                Anaya Group has been at the forefront of luxury real estate for over 15 years. 
+                Anaya Group has been at the forefront of real estate for over 15 years. 
                 We combine deep market knowledge with personalized service to help our clients 
                 find their perfect property investment.
               </p>

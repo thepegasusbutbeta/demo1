@@ -22,8 +22,7 @@ export default function Hero() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="max-w-3xl">
           <h1 className="text-4xl md:text-6xl font-bold text-primary-foreground mb-6" data-testid="text-hero-title">
-            Find Your Dream Home with 
-            <span className="text-chart-2"> Anaya Group</span>
+            Plotting your dreams.
           </h1>
           <p className="text-xl text-primary-foreground/90 mb-8 leading-relaxed" data-testid="text-hero-subtitle">
             Discover exceptional properties with our premium real estate services. 
